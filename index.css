@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    width: 100%;
+}
+
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid #ccc;
+}
+
+#navbar h1 {
+    color: #0074e8;
+    font-size: 32px;
+}
+
+#navbar div {
+    display: flex;
+    gap: 25px;
+}
+
+#navbar div p {
+    border: 1px solid #0074e8;
+    padding: 5px 10px;
+    color: #0074e8;
+}
+
+#top {
+    padding: 40px;
+}
+
+#top h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+#cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #d71919;
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
+
+.card img {
+    width: 120px;
+    margin: auto;
+    display: block;
+}
+
+.card h3 {
+    margin-top: 20px;
+    font-size: 24px;
+}
+
+.card p {
+    margin: 15px 0;
+}
+
+.card button {
+    padding: 8px 20px;
+    border: none;
+    background: white;
+    color: #d71919;
+    font-weight: bold;
+}
+
+#mid {
+    padding: 40px;
+    border-top: 1px solid #ccc;
+}
+
+#mid h1 {
+    font-size: 38px;
+    margin-bottom: 30px;
+}
+
+#mid-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.mid-card {
+    border: 1px solid #aaa;
+    padding: 20px;
+    text-align: center;
+}
+
+.mid-card img {
+    width: 60px;
+    margin-bottom: 10px;
+}
+
+.mid-card h3 {
+    margin-bottom: 10px;
+}
+
+.mid-card p {
+    margin-bottom: 10px;
+}
+
+.mid-card a {
+    color: #d71919;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+#bottom {
+    padding: 40px;
+    border-top: 1px solid #ccc;
+}
+
+#bottom-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.bottom-img {
+    width: 90%;
+}
+
+#bottom h1 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+#bottom p {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.store-imgs img {
+    width: 150px;
+    margin-right: 20px;
+}
